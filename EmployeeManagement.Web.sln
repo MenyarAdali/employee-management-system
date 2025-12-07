@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EmployeeManagement.Web", "EmployeeManagement.Web\EmployeeManagement.Web.csproj", "{2A6CB520-FB09-466D-AAC4-93903A32ECBD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EmployeeManagement.Models", "EmployeeManagement.Models\EmployeeManagement.Models.csproj", "{47D2785B-20A6-432F-8AA9-974B55F5834A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2A6CB520-FB09-466D-AAC4-93903A32ECBD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2A6CB520-FB09-466D-AAC4-93903A32ECBD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2A6CB520-FB09-466D-AAC4-93903A32ECBD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2A6CB520-FB09-466D-AAC4-93903A32ECBD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{47D2785B-20A6-432F-8AA9-974B55F5834A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{47D2785B-20A6-432F-8AA9-974B55F5834A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{47D2785B-20A6-432F-8AA9-974B55F5834A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{47D2785B-20A6-432F-8AA9-974B55F5834A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {21924789-8B9A-4836-9044-FE0EFE761A40}
+	EndGlobalSection
+EndGlobal
